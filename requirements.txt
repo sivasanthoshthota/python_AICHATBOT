@@ -1,0 +1,8 @@
+
+FastAPI
+uvicorn
+Google-genai
+python-dotev
+jinja2
+
+
